@@ -1,0 +1,11 @@
+:root{--paper:245 246 242;--card:255 255 255;--ink:22 33 29;--soft:84 99 92;--line:223 228 222;--brand:11 122 93;--onbrand:255 255 255}
+.dark{--paper:13 20 18;--card:20 29 26;--ink:230 239 235;--soft:150 168 160;--line:38 52 46;--brand:52 211 168;--onbrand:13 20 18}
+html{scroll-behavior:smooth}
+html[lang=ar] body{line-height:1.9}
+.glass{background:rgb(var(--card)/.72);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgb(var(--line));box-shadow:0 8px 30px -12px rgb(0 0 0/.2)}
+#pill{transition:left .4s cubic-bezier(.3,.9,.3,1),width .4s cubic-bezier(.3,.9,.3,1)}
+dialog#lb::backdrop{background:rgb(0 0 0/.8);backdrop-filter:blur(4px)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+:focus-visible{outline:2px solid rgb(var(--brand));outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
